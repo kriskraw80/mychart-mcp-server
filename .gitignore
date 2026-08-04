@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+
+# Local/personal files — not part of the public repo
+CLAUDE.md
+ToDo.md
+changeLog.txt

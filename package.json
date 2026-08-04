@@ -1,0 +1,51 @@
+{
+  "name": "mychart-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Epic MyChart patient portals - interactive login, list and download your own test results",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mychart-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kriskraw80/mychart-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mychart",
+    "epic",
+    "health",
+    "lab-results",
+    "playwright"
+  ],
+  "author": "kriskraw80",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "playwright": "^1.49.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "mcpName": "io.github.kriskraw80/mychart"
+}
