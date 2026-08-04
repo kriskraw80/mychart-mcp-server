@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kriskraw80/mychart",
   "description": "Connects to Epic MyChart patient portals: interactive login, list and download your own test results",
   "version": "1.0.0",
@@ -10,12 +10,20 @@
   "packages": [
     {
       "registryType": "npm",
-      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "mychart-mcp-server",
       "version": "1.0.0",
       "transport": {
         "type": "stdio"
-      }
+      },
+      "environmentVariables": [
+        {
+          "description": "Default MyChart provider URL (alternative to the mychart_set_provider tool)",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false,
+          "name": "MYCHART_URL"
+        }
+      ]
     }
   ]
 }
